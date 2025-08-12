@@ -46,14 +46,14 @@ else:
 ```
 
 ### 3. Encontre o erro. 
-Enunciado: Faça um programa que leia um vetor (lista) com quinze posições para números inteiros e positivos. Depois da leitura, divida todos os seus elementos pelo menor valor do vetor. Escreva todos os valores do vetor após o cálculo, sendo um valor por linha.
+Enunciado: Faça um programa que leia um vetor (lista) com dez posições para números inteiros e positivos. Depois da leitura, divida todos os seus elementos pelo menor valor do vetor. Escreva todos os valores do vetor após o cálculo, sendo um valor por linha.
 Entradas:
-* Quinze números inteiros.
+* Dez números inteiros.
 
 Saídas:
-* Os quinze valores reais armazenados no vetor.
+* Os dez valores reais armazenados no vetor.
 ```python
-vetor=[0]*15
+vetor=[0]*10
 print(vetor)
 for i in range (len(vetor)) :
 	vetor[i] = int(input())
@@ -71,3 +71,15 @@ for i in range (len(vetor)):
 
 print(vetor)
 ```
+| Exemplo de entrada   | Exemplo de saída |
+| ------------- | ------------- |
+| 15 | 5.0 |
+|  4 | 1.3|
+| 23 | 7.6|
+|  3 | 1.0|
+| 20 | 6.6|
+|  8 | 2.6|
+| 48 | 16.0|
+| 28 | 9.3|
+| 37 | 12.3|
+| 49 | 16.3|
